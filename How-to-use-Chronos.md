@@ -153,4 +153,10 @@ class MyActivity extends ChronoActivity{
 ```
 
 # What else?
-The description above does cover only the basic scenario of Chronos usage. For additional info, please, look at the [Sample app code](https://github.com/RedMadRobot/Chronos/tree/master/app).
+The description above does cover only the basic scenario of Chronos usage. The following articles covers more complex usage cases:
+
+* [Single run mode] (https://github.com/RedMadRobot/Chronos/wiki/Sinlge-launch-mode)
+* [Broadcast run mode] (https://github.com/RedMadRobot/Chronos/wiki/Broadcasting-results)
+* [Canceling runs] (https://github.com/RedMadRobot/Chronos/wiki/Canceling-operations)
+
+For additional info, please, look at the [Sample app code](https://github.com/RedMadRobot/Chronos/tree/master/app).
