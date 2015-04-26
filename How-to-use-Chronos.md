@@ -1,6 +1,6 @@
 There are four steps you should take to fully integrate Chronos to your app.
 
-## Step one – Setting up GUI
+## Step one – setting up GUI
 First of all, you need setup your Activity or Fragment to be connected to Chronos. There are two ways:
 
 + You may create a field of [ChronosConnector](https://github.com/RedMadRobot/Chronos/blob/master/chronos/src/main/java/com/redmadrobot/chronos/ChronosConnector.java) type in your Activity of Fragment, and use its interface to do the job. It is important to call its `onCreate, onResume, onSaveInstanceState, onPause` methods in corresponding methods of Activity of Fragment.
