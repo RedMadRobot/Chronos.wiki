@@ -33,7 +33,7 @@ class MyActivity extends Activity{
     }
 }
 ```
-+ You may extend an already set up class from [com.redmadrobot.chronos.gui](https://github.com/RedMadRobot/Chronos/tree/master/chronos/src/main/java/com/redmadrobot/chronos/gui) package. In that case you would have a wrapper interface of [ChronosConnector](https://github.com/RedMadRobot/Chronos/blob/master/chronos/src/main/java/com/redmadrobot/chronos/ChronosConnector.java) in your Activity or Fragment.
++ You may extend an already set up class from [com.redmadrobot.chronos.gui](https://github.com/RedMadRobot/Chronos/tree/master/chronos/src/main/java/com/redmadrobot/chronos/gui) package. In that case you would have a [wrapper interface] (https://github.com/RedMadRobot/Chronos/blob/master/chronos/src/main/java/com/redmadrobot/chronos/gui/ChronosConnectorWrapper.java) of [ChronosConnector](https://github.com/RedMadRobot/Chronos/blob/master/chronos/src/main/java/com/redmadrobot/chronos/ChronosConnector.java) in your Activity or Fragment.
 ```java
 class MyActivity extends ChronoActivity{
 }
