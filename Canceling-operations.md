@@ -86,7 +86,7 @@ In short – no. But Chronos will do its best. However it is guaranteed, that yo
 Also there is a few things about stopping the operation execution, that you can find handy.
 
 ## Interrupting
-As you may mentioned `cancel(int, boolean)` method of `ChronosConnector` has a second boolean parameter, which represents a permission to interrupt background threads. Set to `true` it will cause Chronos to interrupt a running thread, `false` will let the thread finish.
+As you may noticed `cancel(int, boolean)` method of `ChronosConnector` has a second boolean parameter, which represents a permission to interrupt background threads. Set to `true` it will cause Chronos to interrupt a running thread, `false` will let the thread finish.
 
 ## Cancellation effect
 Both `cancel(int, boolean)` method of `ChronosConnector`, and `cancelOperation(int)` of pre-defined GUI classes returns `boolean`, that represents the effect of cancellation. If `true` is returned, Chronos either interrupted the running thread, or just marked the run as "cancelled", which would lead to no result delivery situation, no matter when and how will the actual run stop. If `false` is returned, Chronos didn't find a running operation with given ID, or there is something else, that prevents it from stopping the operation.
