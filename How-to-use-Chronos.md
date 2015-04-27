@@ -76,8 +76,13 @@ class MyOperation extends ChronosOperation<BusinessObject> {
         return Result.class;
     }
 
+    // the class is a named version of ChronosOperationResult<> generic class
+    // it is required because Java disallows method overriding by using generic class with another parameter
+    // and result delivery is based on calling particular methods with the exact same result class
+    // later we'll see how Chronos use this class
     public final static class Result extends ChronosOperationResult<BusinessObject> {
-
+        // usually this class is empty, but you may add some methods to customize its behavior
+        // however, it must have a public constructor with no arguments
     }
 }
 ```
