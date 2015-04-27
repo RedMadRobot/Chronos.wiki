@@ -5,7 +5,7 @@ Sometimes a user might want background job to stop, and Chronos gives developers
 First of all, we need somehow show Chronos that it has to stop "that" operation launch. Each time Chronos starts running an operation, the run obtains a unique (within a single Android process) integer ID.
 
 ```java
-class MyActivity extends ChronoActivity{
+class MyActivity extends ChronosActivity{
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -25,7 +25,7 @@ class MyActivity extends ChronoActivity{
 For instance, [tagged launches] (https://github.com/RedMadRobot/Chronos/wiki/Sinlge-launch-mode) would give you a same ID for later calls when the first is not over yet.
 
 ```java
-class MyActivity extends ChronoActivity{
+class MyActivity extends ChronosActivity{
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -51,7 +51,7 @@ Also, you may reference launch by its tag (if it is a tagged launch, of course).
 After we got a run ID, we can use it as a first parameter to `cancel(int, boolean)` method of `ChronosConnector`, or as a single parameter in `cancelOperation(int)` of pre-defined GUI classes.
 
 ```java
-class MyActivity extends ChronoActivity{
+class MyActivity extends ChronosActivity{
 
     private int mLastRunId;
 
