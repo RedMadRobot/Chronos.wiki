@@ -1,6 +1,6 @@
 Sometimes a user might want background job to stop, and Chronos gives developers such option.
 
-# How to reference to a running operation
+# How to reference a running operation
 
 First of all, we need somehow show Chronos that it has to stop "that" operation launch. Each time Chronos starts running an operation, the run obtains a unique (within a single Android process) integer ID.
 
