@@ -72,7 +72,7 @@ class MyActivity extends ChronoActivity{
         cancelButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(final View v) {
-                cancelOperation(mLastRunId); // Chronos would try to spot the run
+                cancelOperation(mLastRunId); // Chronos would try to stop the run
             }
         });
     }
