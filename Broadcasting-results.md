@@ -3,10 +3,10 @@ Chronos provides a technology to broadcast a single Operations result to all Chr
 # Launch an operation for broadcast
 To launch an Operation, which result has to be delivered to all Chronos clients. That means, each ChronosConnector will deliver the result to an attached GUI object, in the same relation to the lifecycle, as if it would be a not broadcast result.
 
-To an Operation in broadcast mode, use either `runOperation(Operation, boolean)` method of ChronosConnector with the second parameter set to `true`, or call `runOperationBroadcast` in accessors of pre-defined GUI classes.  
+To run an Operation in broadcast mode, use either `runOperation(Operation, boolean)` method of ChronosConnector with the second parameter set to `true`, or call `runOperationBroadcast` in accessors of pre-defined GUI classes.  
 
 ```java
-class MyActivity extends ChronoActivity{
+class MyActivity extends ChronosActivity{
 
     private void loadWithBroadcast(){
          runOperationBroadcast(new MyOperation());
