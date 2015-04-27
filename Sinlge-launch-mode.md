@@ -3,7 +3,7 @@ Sometimes it is required that a given operation must not start if there is a run
 
 This is how typically Activity loads data.
 ```java
-class MyActivity extends ChronoActivity{
+class MyActivity extends ChronosActivity{
 
     private BusinessObject mData;
 
@@ -33,7 +33,7 @@ To mark two launches as "the same" simply provide a non-null `String` `tag` obje
 Let's see, how does this approach changes the example:
 
 ```java
-class MyActivity extends ChronoActivity{
+class MyActivity extends ChronosActivity{
 
     private final static String LOADING_DATA_TAG = "loading_data";
 
