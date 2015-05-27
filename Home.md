@@ -14,4 +14,8 @@ Basically, any time you need to do some job in a background thread, and return i
 
 # How to use Chronos?
 
+To add Chronos to your project simply add the following code to `dependencies` section of your `build.gradle` file:
+
+`compile 'com.redmadrobot:chronos:1.0.5'`
+
 Here is a quick four-step [guide] (https://github.com/RedMadRobot/Chronos/wiki/How-to-use-Chronos) that explains how you can integrate Chronos to your project.
