@@ -164,4 +164,12 @@ The description above does cover only the basic scenario of Chronos usage. The f
 * [Broadcast run mode] (https://github.com/RedMadRobot/Chronos/wiki/Broadcasting-results)
 * [Canceling runs] (https://github.com/RedMadRobot/Chronos/wiki/Canceling-operations)
 
+To not let Proguard rename callback methods, add this code to the Proguard config file:
+```
+-keepclassmembers class ** {
+ public void onOperationFinished*(**);
+ public void onBroadcastOperationFinished*(**);
+}
+```
+
 For additional info, please, look at the [Sample app code](https://github.com/RedMadRobot/Chronos/tree/master/app).
